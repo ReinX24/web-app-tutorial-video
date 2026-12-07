@@ -1,0 +1,102 @@
+1
+00:00:00,650 --> 00:00:03,915
+Welcome sa Bank Management Episode one.
+
+2
+00:00:03,915 --> 00:00:09,878
+Sa Bank Account Onboarding, makikita ang bank
+account register at ang settings para sa
+
+3
+00:00:09,878 --> 00:00:11,681
+posting at reconciliation.
+
+4
+00:00:11,681 --> 00:00:15,378
+Dummy environment ang gamit natin sa buong
+demo.
+
+5
+00:00:16,242 --> 00:00:18,639
+Click ang Register account.
+
+6
+00:00:18,639 --> 00:00:24,431
+Piliin ang bank, ilagay ang branch, at enter
+ang account number at account holder.
+
+7
+00:00:24,431 --> 00:00:28,155
+Synthetic ang account number na makikita sa
+demo.
+
+8
+00:00:28,155 --> 00:00:30,470
+Piliin din ang account type.
+
+9
+00:00:31,355 --> 00:00:37,844
+Sa Linked G L, piliin ang dedicated Cash in
+Bank account para sa bank account na ito.
+
+10
+00:00:37,844 --> 00:00:41,412
+I-check ang onboarding date at opening
+balance.
+
+11
+00:00:41,412 --> 00:00:44,505
+Zero ang opening balance sa example.
+
+12
+00:00:44,505 --> 00:00:47,715
+I-click ang Register account para i-save.
+
+13
+00:00:48,571 --> 00:00:51,626
+Hanapin ang demo account sa register.
+
+14
+00:00:51,626 --> 00:00:55,602
+Sa Actions, piliin ang Reconciliation
+settings.
+
+15
+00:00:55,602 --> 00:01:00,181
+Piliin ang tamang company at i-check ang Cash
+in Bank G L.
+
+16
+00:01:00,181 --> 00:01:04,971
+I-save ang settings bago gamitin ang account
+sa Bank Reconciliation.
+
+17
+00:01:05,838 --> 00:01:11,814
+Sa Posting setup, makikita ang shared G L
+mappings na ginagamit ng bank modules.
+
+18
+00:01:11,814 --> 00:01:16,922
+Kapag may kulang na mapping, maaaring ma-block
+ang posting na gumagamit nito.
+
+19
+00:01:16,922 --> 00:01:20,316
+I-review muna ang listahan bago mag-post.
+
+20
+00:01:21,183 --> 00:01:25,988
+I-refresh ang register at buksan ulit ang
+Reconciliation settings.
+
+21
+00:01:25,988 --> 00:01:32,162
+I-check ang bank at branch, ang company, at
+ang linked Cash in Bank G L. Ready na ang demo
+
+22
+00:01:32,162 --> 00:01:35,661
+account para sa susunod na episode sa Bank
+Deposit.
+

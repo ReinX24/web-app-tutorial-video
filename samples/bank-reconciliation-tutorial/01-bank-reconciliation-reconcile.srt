@@ -1,0 +1,125 @@
+1
+00:00:00,650 --> 00:00:04,271
+Welcome sa Episode One ng Bank Reconciliation.
+
+2
+00:00:04,271 --> 00:00:11,300
+Gagamit tayo ng simulated training data para ma-
+reconcile ang bank statement at ang Cash in Bank ledger.
+
+3
+00:00:12,749 --> 00:00:16,829
+I-check ang bank account at ang period na ire-reconcile.
+
+4
+00:00:20,048 --> 00:00:24,373
+Ang opening balance ng statement ay ₱1,000.
+
+5
+00:00:25,765 --> 00:00:31,068
+Ang statement ending balance ay ₱1,450.
+
+6
+00:00:32,466 --> 00:00:38,733
+Click ang Add line para ilagay ang ₱500 deposit mula sa
+bank statement.
+
+7
+00:00:40,115 --> 00:00:44,385
+Mag-add ng hiwalay na line para sa ₱50 bank fee.
+
+8
+00:00:44,385 --> 00:00:48,044
+Negative ito dahil nabawasan ang bank balance.
+
+9
+00:00:49,484 --> 00:00:54,855
+Para sa maraming statement lines, gamitin ang Template
+at Import Excel.
+
+10
+00:00:56,235 --> 00:01:00,777
+Click ang Refresh ledger para makita ang posted book
+entries.
+
+11
+00:01:00,777 --> 00:01:05,836
+Ang book balance bago mag-adjust ay ₱1,300.
+
+12
+00:01:07,282 --> 00:01:14,487
+I-search ang demo deposit reference para makita ang
+parehong transaction sa bank statement at sa books.
+
+13
+00:01:15,866 --> 00:01:20,394
+I-select ang ₱500 deposit sa bank statement.
+
+14
+00:01:21,782 --> 00:01:25,291
+I-select din ang kaparehong deposit sa books.
+
+15
+00:01:25,291 --> 00:01:29,032
+Zero dapat ang difference ng dalawang napiling line.
+
+16
+00:01:30,482 --> 00:01:32,456
+Click ang Match.
+
+17
+00:01:32,456 --> 00:01:35,939
+Hanapin ang parehong entries sa Matched filter.
+
+18
+00:01:40,720 --> 00:01:45,275
+Sa Books, i-click ang Classify sa ₱200 check.
+
+19
+00:01:45,275 --> 00:01:49,791
+Piliin ang Outstanding check, tapos i-click ang Save
+treatment.
+
+20
+00:01:51,349 --> 00:01:55,509
+Sa Bank statement, i-click ang Classify sa bank fee.
+
+21
+00:01:55,509 --> 00:01:58,867
+Piliin ang Debit memo, record in books.
+
+22
+00:02:01,316 --> 00:02:05,763
+Sa offset account, piliin ang Bank Charges Expense.
+
+23
+00:02:10,952 --> 00:02:16,454
+I-click ang Save treatment para ma-save ang
+classification at ang offset account.
+
+24
+00:02:17,850 --> 00:02:20,378
+I-click ang Queue adjustment.
+
+25
+00:02:20,378 --> 00:02:26,763
+Naka-ready na ngayon ang ₱50 adjustment para i-review at
+i-post sa susunod na episode.
+
+26
+00:02:28,198 --> 00:02:34,194
+Parehong ₱1,250 ang adjusted bank at book balances.
+
+27
+00:02:34,194 --> 00:02:36,576
+Zero ang difference.
+
+28
+00:02:38,015 --> 00:02:41,872
+Buksan ulit ang October period sa Period button.
+
+29
+00:02:41,872 --> 00:02:48,362
+Nandoon pa rin ang match at treatments, at may isang
+adjustment na ipo-post sa susunod na episode.
+

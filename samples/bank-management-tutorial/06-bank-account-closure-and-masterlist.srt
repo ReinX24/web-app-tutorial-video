@@ -1,0 +1,112 @@
+1
+00:00:00,650 --> 00:00:04,152
+Welcome sa Bank Management, Episode six.
+
+2
+00:00:04,152 --> 00:00:10,349
+Iche-check natin kung ready nang isara ang
+bank account, at ibe-verify ang status sa Bank
+
+3
+00:00:10,349 --> 00:00:11,115
+Masterlist.
+
+4
+00:00:12,543 --> 00:00:18,229
+Sa Inactivity scan, makikita ang huling
+activity at classification ng account.
+
+5
+00:00:18,229 --> 00:00:22,114
+Buksan ang account kung kailangan mong tingnan
+ang detalye.
+
+6
+00:00:23,888 --> 00:00:29,469
+Sa Account closure, piliin ang training
+account ending zero zero five zero.
+
+7
+00:00:29,469 --> 00:00:31,998
+I-click ang Run closure check.
+
+8
+00:00:31,998 --> 00:00:36,538
+May transfer pang naghihintay ng settlement,
+kaya blocked ang closure.
+
+9
+00:00:36,538 --> 00:00:40,643
+Balikan ang Episode five para sa transfer
+settlement.
+
+10
+00:00:42,072 --> 00:00:47,758
+Piliin naman ang account ending zero zero six
+zero at i-run ulit ang check.
+
+11
+00:00:47,758 --> 00:00:51,577
+Zero ang book balance at pasado ang system
+checks.
+
+12
+00:00:51,577 --> 00:00:56,024
+I-confirm din sa bank kung may active
+auto-debit mandate pa.
+
+13
+00:00:57,441 --> 00:01:04,459
+Sa Final settlement, i-check ang closing
+cut-off. Sa demo, maglagay ng ₱100 na accrued
+
+14
+00:01:04,459 --> 00:01:05,193
+interest.
+
+15
+00:01:05,193 --> 00:01:10,143
+Lalabas sa preview ang ₱20 na tax at ₱80 na
+net payout.
+
+16
+00:01:11,560 --> 00:01:14,128
+I-click ang Post settlement.
+
+17
+00:01:14,128 --> 00:01:18,762
+Hintayin ang confirmation at tandaan ang
+journal number ng settlement.
+
+18
+00:01:20,190 --> 00:01:23,771
+Sa Status lock, piliin ang closure reason.
+
+19
+00:01:23,771 --> 00:01:29,418
+I-click ang Lock account as Closed, at
+hintayin ang confirmation bago lumipat sa
+
+20
+00:01:29,418 --> 00:01:30,195
+Masterlist.
+
+21
+00:01:31,628 --> 00:01:35,893
+Sa Bank Masterlist, hanapin ang parehong
+account number.
+
+22
+00:01:35,893 --> 00:01:39,593
+I-check na Closed na ang status ng training
+account.
+
+23
+00:01:41,030 --> 00:01:46,335
+Sa Movement Logs, makikita kung saan
+magre-review ng activity history.
+
+24
+00:01:46,335 --> 00:01:49,614
+Ito ang huling episode ng Bank Management.
+

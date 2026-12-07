@@ -1,0 +1,86 @@
+1
+00:00:00,650 --> 00:00:03,836
+Welcome sa Bank Management Episode three.
+
+2
+00:00:03,836 --> 00:00:09,050
+Sa Cash and Bank Transactions, makikita ang
+bank memos at transfers.
+
+3
+00:00:09,050 --> 00:00:14,300
+Gagamit tayo ng dalawang dummy accounts at
+magre-record ng simulated transfer.
+
+4
+00:00:15,187 --> 00:00:17,729
+Buksan ang New transaction.
+
+5
+00:00:17,729 --> 00:00:24,008
+Piliin ang Credit memo kapag may dinagdag ang
+bank sa account, gaya ng credit adjustment.
+
+6
+00:00:24,008 --> 00:00:28,718
+Piliin ang Debit memo para sa bank charges o
+ibang deductions.
+
+7
+00:00:28,718 --> 00:00:32,337
+May hiwalay ding Interest tab para sa interest
+earned.
+
+8
+00:00:33,193 --> 00:00:37,577
+Sa Transfer tab, piliin ang sending at
+receiving accounts.
+
+9
+00:00:37,577 --> 00:00:42,290
+Ilagay ang amount, transfer fee kung mayroon,
+at value date.
+
+10
+00:00:42,290 --> 00:00:46,593
+Sa demo, one hundred pesos ang transfer at
+walang fee.
+
+11
+00:00:46,593 --> 00:00:49,369
+Ilagay ang reference sa Remarks.
+
+12
+00:00:50,241 --> 00:00:52,664
+I-click ang Post transfer.
+
+13
+00:00:52,664 --> 00:00:59,022
+Sa unang posting, lalabas ang amount sa source
+account at mapupunta sa Transfers in transit.
+
+14
+00:00:59,022 --> 00:01:04,114
+Pending ang transfer habang hinihintay ang
+settlement sa destination account.
+
+15
+00:01:04,984 --> 00:01:09,512
+Hanapin ang generated reference sa
+Transactions at buksan ito.
+
+16
+00:01:09,512 --> 00:01:14,884
+I-check ang source, destination, amount, at
+journal ng unang posting.
+
+17
+00:01:14,884 --> 00:01:19,028
+Makikita rin ang pending transfer sa Transfers
+in clearing.
+
+18
+00:01:19,028 --> 00:01:24,384
+Doon ito ise-settle kapag umabot na sa value
+date at confirmed na ang receipt.
+

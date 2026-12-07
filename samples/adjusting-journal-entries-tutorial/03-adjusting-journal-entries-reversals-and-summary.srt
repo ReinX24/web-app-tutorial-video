@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:06,128
+Para gumawa ng reversal, hanapin ang hiwalay na posted sample sa Posting of Entries.
+
+2
+00:00:06,078 --> 00:00:08,776
+Sa More, piliin ang Reverse.
+
+3
+00:00:08,776 --> 00:00:12,960
+Tingnan ang original, reversed, at remaining amounts.
+
+4
+00:00:12,960 --> 00:00:17,526
+Available ang Full reversal kapag eligible pa ang buong entry.
+
+5
+00:00:17,526 --> 00:00:23,144
+Para sa bahagi lang o natitirang halaga, piliin ang Partial o remaining reversal.
+
+6
+00:00:23,780 --> 00:00:28,690
+Sa reversal editor, naka-link ang accounts at mga linya sa original.
+
+7
+00:00:28,640 --> 00:00:32,693
+I-check ang reversal date, reference, at balanse.
+
+8
+00:00:32,693 --> 00:00:37,785
+Sa Save for Revision, mabibigyan ang reversal ng sariling journal number.
+
+9
+00:00:37,785 --> 00:00:43,298
+Isumite ito at dumaan sa posting workflow para magkaroon ng epekto sa ledger.
+
+10
+00:00:43,900 --> 00:00:48,652
+Sa Summary, gamitin ang search para makita ang training entries.
+
+11
+00:00:48,602 --> 00:00:54,589
+Buksan ang View para ma-check ang posted entry at ang link sa original kung reversal ito.
+
+12
+00:00:54,589 --> 00:01:02,036
+Ang CSV at PDF actions ay gumagamit ng lahat ng resulta na pasok sa filter, kasama ang ibang pages.

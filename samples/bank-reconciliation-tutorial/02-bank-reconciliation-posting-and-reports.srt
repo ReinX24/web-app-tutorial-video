@@ -1,0 +1,85 @@
+1
+00:00:00,650 --> 00:00:04,284
+Welcome sa Episode Two ng Bank Reconciliation.
+
+2
+00:00:04,284 --> 00:00:11,589
+Itutuloy natin ang October reconciliation mula sa
+Episode One gamit ang parehong simulated training data.
+
+3
+00:00:12,599 --> 00:00:16,588
+Sa Posting, i-check ang period at ang Posting date.
+
+4
+00:00:16,588 --> 00:00:22,406
+Sa Search journal, hanapin ang reference ng bank fee at
+tingnan kung Ready na ang entry.
+
+5
+00:00:23,399 --> 00:00:26,230
+I-review ang dalawang journal lines.
+
+6
+00:00:26,230 --> 00:00:30,667
+Debit sa Bank Charges Expense, at credit sa Cash in
+Bank.
+
+7
+00:00:30,667 --> 00:00:34,022
+Parehong ₱50 ang debit at credit.
+
+8
+00:00:35,017 --> 00:00:39,111
+Kapag tama ang preview, i-click ang Post para sa fee.
+
+9
+00:00:39,111 --> 00:00:42,430
+Simulated posting ito sa training fixture.
+
+10
+00:00:43,432 --> 00:00:46,855
+Posted na ang entry at may GL reference.
+
+11
+00:00:46,855 --> 00:00:51,766
+Ang ledger after posting ay ₱1,250.
+
+12
+00:00:51,766 --> 00:00:54,226
+Zero na ang Still to post.
+
+13
+00:00:55,222 --> 00:01:00,461
+Sa Reports, buksan ang Reconciliation statement para sa
+parehong period.
+
+14
+00:01:02,097 --> 00:01:06,718
+Sa statement, ibawas ang outstanding check sa bank
+balance.
+
+15
+00:01:06,718 --> 00:01:10,115
+Sa books, makikita ang epekto ng bank fee.
+
+16
+00:01:10,115 --> 00:01:16,786
+Parehong ₱1,250 ang adjusted balances, at zero ang
+difference.
+
+17
+00:01:17,782 --> 00:01:24,482
+Sa Adjusting entries journal, hanapin ang Posted na fee
+at i-check ang parehong GL reference.
+
+18
+00:01:26,400 --> 00:01:31,152
+Bumalik sa Reconciliation statement at i-click ang
+Export to Excel.
+
+19
+00:01:31,152 --> 00:01:37,734
+Sa na-download na workbook, i-check ang account, period,
+at ang parehong adjusted balances.
+

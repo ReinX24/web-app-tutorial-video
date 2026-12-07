@@ -1,0 +1,95 @@
+1
+00:00:00,650 --> 00:00:03,902
+Welcome sa Bank Management Episode four.
+
+2
+00:00:03,902 --> 00:00:09,769
+Sa Check and Clearing, matitrace natin ang
+issued check mula sa posted Treasury voucher
+
+3
+00:00:09,769 --> 00:00:11,523
+hanggang sa bank clearing.
+
+4
+00:00:11,523 --> 00:00:14,326
+Dummy records ang gamit sa demo.
+
+5
+00:00:15,203 --> 00:00:19,810
+Sa Search checks, hanapin ang check number at
+buksan ang record.
+
+6
+00:00:19,810 --> 00:00:23,800
+I-compare ang amount, date, at voucher
+reference.
+
+7
+00:00:23,800 --> 00:00:27,787
+Ang D P reference ay ang disbursement payment
+ID.
+
+8
+00:00:27,787 --> 00:00:33,050
+Makikita sa event history kung kailan na-issue
+ang check mula sa posted voucher.
+
+9
+00:00:33,912 --> 00:00:39,414
+Para sa Pending na issued check, piliin ang
+Release at i-review ang release date.
+
+10
+00:00:39,414 --> 00:00:42,733
+Kapag naibigay na sa payee, i-confirm ito.
+
+11
+00:00:42,733 --> 00:00:45,548
+Lilipat ang status sa In clearing.
+
+12
+00:00:45,548 --> 00:00:48,719
+Ang release ay walang bagong journal entry.
+
+13
+00:00:49,603 --> 00:00:54,816
+Kapag In clearing na, piliin ang Mark cleared
+pagkatapos makumpirma ng bank.
+
+14
+00:00:54,816 --> 00:00:57,476
+Gamitin ang actual clearing date.
+
+15
+00:00:57,476 --> 00:01:02,318
+Kung binalik ng bank ang check, nasa parehong
+menu ang Record return.
+
+16
+00:01:02,318 --> 00:01:05,621
+I-preview lang natin ang mga action sa demo.
+
+17
+00:01:06,499 --> 00:01:10,409
+Balikan ang original check at tingnan ang
+event history.
+
+18
+00:01:10,409 --> 00:01:14,859
+Makikita ang Issue, Release, at Clear, kasama
+ang dates.
+
+19
+00:01:14,859 --> 00:01:17,372
+Cleared ang final status.
+
+20
+00:01:17,372 --> 00:01:23,463
+Gamitin ang check number at source reference
+para ma-trace ulit ang record pagkatapos ng
+
+21
+00:01:23,463 --> 00:01:24,017
+refresh.
+

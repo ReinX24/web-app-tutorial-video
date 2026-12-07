@@ -1,0 +1,116 @@
+1
+00:00:00,650 --> 00:00:04,244
+Welcome sa Bank Management, Episode five.
+
+2
+00:00:04,244 --> 00:00:09,651
+Ise-settle natin ang pending bank transfer
+mula sa Episode three at iche-check ang
+
+3
+00:00:09,651 --> 00:00:11,300
+dalawang journal entries.
+
+4
+00:00:12,701 --> 00:00:15,532
+Buksan ang Transfers in clearing.
+
+5
+00:00:15,532 --> 00:00:21,939
+Hanapin ang reference ng ₱100 na transfer, at
+i-check ang sending account, receiving
+
+6
+00:00:21,939 --> 00:00:23,693
+account, at value date.
+
+7
+00:00:25,126 --> 00:00:28,089
+Tingnan ang pangalawang training transfer.
+
+8
+00:00:28,089 --> 00:00:32,552
+Disabled ang Settle dahil hindi pa dumarating
+ang value date nito.
+
+9
+00:00:33,966 --> 00:00:36,337
+Buksan ang due na transfer.
+
+10
+00:00:36,337 --> 00:00:38,576
+Posted na ang Leg 1.
+
+11
+00:00:38,576 --> 00:00:44,721
+Sa step na iyon, lumabas ang pera sa sending
+account at pumasok sa Transfers in Transit.
+
+12
+00:00:44,721 --> 00:00:46,931
+Pending pa ang Leg 2.
+
+13
+00:00:48,361 --> 00:00:54,481
+Kapag confirmed na ang receipt sa receiving
+bank at umabot na sa value date, i-click ang
+
+14
+00:00:54,481 --> 00:00:54,968
+Settle.
+
+15
+00:00:54,968 --> 00:00:59,313
+Sa training example, mawawala ang transfer sa
+clearing queue.
+
+16
+00:01:00,730 --> 00:01:05,219
+Sa Bank transactions, hanapin ulit ang
+parehong reference.
+
+17
+00:01:05,219 --> 00:01:07,498
+Completed na ang transfer.
+
+18
+00:01:07,498 --> 00:01:12,051
+Buksan ang details para makita ang dalawang
+journal references.
+
+19
+00:01:13,463 --> 00:01:16,123
+Buksan ang journal ng Leg 1.
+
+20
+00:01:16,123 --> 00:01:22,823
+Para sa ₱100, debit ang Transfers in Transit
+at credit ang sending bank account.
+
+21
+00:01:24,595 --> 00:01:27,413
+Buksan naman ang journal ng Leg 2.
+
+22
+00:01:27,413 --> 00:01:32,021
+Debit ang receiving bank account at credit ang
+Transfers in Transit.
+
+23
+00:01:32,021 --> 00:01:35,166
+₱100 ang debit at credit.
+
+24
+00:01:36,927 --> 00:01:41,127
+I-check ang parehong journal numbers bago
+isara ang record.
+
+25
+00:01:41,127 --> 00:01:47,053
+Sa dalawang entries, makikita kung kailan
+lumabas ang pera at kung kailan ito pumasok sa
+
+26
+00:01:47,053 --> 00:01:48,063
+receiving bank.
+

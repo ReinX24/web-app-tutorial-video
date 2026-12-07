@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,405
+Buksan ang Audit Trail.
+
+2
+00:00:02,355 --> 00:00:05,789
+I-search ang journal number ng training entry.
+
+3
+00:00:05,789 --> 00:00:11,026
+Puwedeng paliitin pa ang results gamit ang date range, action, o user.
+
+4
+00:00:11,026 --> 00:00:15,671
+Halimbawa, piliin ang This month para sa activity ngayong buwan.
+
+5
+00:00:16,300 --> 00:00:22,486
+I-click ang Show details para makita ang pagbabago, oras, at kung sino ang gumawa.
+
+6
+00:00:22,436 --> 00:00:30,384
+Hanapin din ang supporting document event. Dito maikokonekta ang pag-save, pag-submit, at pag-post sa iisang journal.
+
+7
+00:00:31,020 --> 00:00:36,720
+I-click ang Export CSV kung kailangan ang filtered audit events sa spreadsheet.
+
+8
+00:00:36,670 --> 00:00:40,735
+Gamitin ang Print audit trail para makita ang print view.
+
+9
+00:00:40,735 --> 00:00:46,130
+Kapag magse-share ng report, i-check muna kung tama ang journal at date filter.

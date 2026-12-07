@@ -1,0 +1,83 @@
+1
+00:00:00,650 --> 00:00:03,810
+Welcome sa Bank Management Episode two.
+
+2
+00:00:03,810 --> 00:00:10,133
+Sa Bank Deposit, gagawa tayo ng deposit slip
+gamit ang dummy bank account na ni-register
+
+3
+00:00:10,133 --> 00:00:11,642
+natin sa Episode one.
+
+4
+00:00:12,519 --> 00:00:17,087
+Sa Undeposited collections, hanapin ang
+collection reference.
+
+5
+00:00:17,087 --> 00:00:19,866
+Piliin ang line na isasama sa slip.
+
+6
+00:00:19,866 --> 00:00:25,155
+Sa example na ito, thirty three pesos na cash
+overage ang ide-deposit.
+
+7
+00:00:25,155 --> 00:00:29,445
+I-check ang selected total bago i-click ang
+New deposit slip.
+
+8
+00:00:30,319 --> 00:00:33,032
+Piliin ang destination account.
+
+9
+00:00:33,032 --> 00:00:36,534
+Gagamitin natin ang demo B D O account.
+
+10
+00:00:36,534 --> 00:00:41,153
+I-check ang deposit date at ilagay ang slip or
+validation number.
+
+11
+00:00:41,153 --> 00:00:44,640
+Training reference lang ang ginagamit natin
+dito.
+
+12
+00:00:45,494 --> 00:00:49,207
+I-review ang Deposit slip contents at ang
+total.
+
+13
+00:00:49,207 --> 00:00:52,709
+Makikita rin ang journal preview para sa
+deposit.
+
+14
+00:00:52,709 --> 00:00:56,512
+Kapag tama ang details, i-click ang Save slip.
+
+15
+00:00:57,389 --> 00:01:02,207
+Sa Deposit slips, hanapin ang saved reference
+at buksan ang slip.
+
+16
+00:01:02,207 --> 00:01:07,525
+I-check ang destination account, ang item, at
+ang thirty three peso total.
+
+17
+00:01:07,525 --> 00:01:09,736
+Prepared ang status.
+
+18
+00:01:09,736 --> 00:01:14,841
+Kapag naibigay na sa bank ang deposit, saka
+gamitin ang Mark deposited.
+
