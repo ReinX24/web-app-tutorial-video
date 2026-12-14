@@ -52,6 +52,12 @@ Use your provider's invocation from above and give it the app URL, workflow, tra
 
 > Use `web-app-tutorial-video` to record how to add and edit a payee at `http://localhost:3000/fm/petty-cash/onboarding`. Use the signed-in training account and dummy records. Keep the sidebar visible, pause after opening dialogs and saving, and narrate each action when it happens. Export the reviewed MP4 and SRT to `tutorials/petty-cash/`. Use English narration and captions.
 
+## Guided walkthroughs
+
+Teach one action at a time. Explain why it matters, highlight the control for 1-2 seconds, then click as you name the action. Once the narration ends and the result is visible, pause for 3-5 seconds. Give viewers 5-8 seconds to compare dense tables or journal entries.
+
+When updating a series, check the current app for missing steps and changed controls. Review the finished video at normal speed to catch obscured buttons, captions that arrive too early, and results that disappear too quickly.
+
 ## Run the media helper directly
 
 Run these commands from the skill folder. For synthesized narration, install `edge-tts` with `python -m pip install edge-tts`. This option sends the narration text to the speech service, so use training-safe text. You can also use your own voice files and caption files with the manifest format in [SKILL.md](SKILL.md).
@@ -65,13 +71,13 @@ Run these commands from the skill folder. For synthesized narration, install `ed
 2. Generate the narration before recording so you can pace the actions and leave time for viewers to read the result.
 
    ```sh
-   python scripts/tutorial_media.py narrate narration.json --work-dir scratch/voice --voice en-US-JennyNeural
+   python scripts/tutorial_media.py narrate narration.json --work-dir scratch/voice --voice en-US-JennyNeural --rate=-15%
    ```
 
-3. Record the browser and save the measured scene starts and end time in `capture.json`. Use the same scene IDs and order as the narration. The video path is relative to `capture.json`. Replace these sample timestamps with the actual times from your recording.
+3. Record the browser and save the measured scene starts and end time in `capture.json`. Use the same scene IDs and order as the narration. The video path is relative to `capture.json`. Replace these sample timestamps with the actual times from your recording. The example starts at 2 seconds and ends at 13.1 seconds, allowing a 0.1-second lead-in, 7 seconds of narration, and a 4-second reading pause. Extend the scene if the result appears later.
 
    ```json
-   {"video":"capture.webm","timings":[{"id":"intro","start":2.0}],"end":8.5}
+   {"video":"capture.webm","timings":[{"id":"intro","start":2.0}],"end":13.1}
    ```
 
 4. Render the MP4 and matching SRT, then verify the export.
