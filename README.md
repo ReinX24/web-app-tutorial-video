@@ -39,13 +39,13 @@ For a shared repository, `.agents/skills/web-app-tutorial-video/` gives Codex, G
 
 Use a local agent with access to your browser, application, and shell for the full recording workflow. Hosted chat is suitable for planning and writing narration. To record an app on `localhost` or a private network and render the video, run the workflow from a machine that can reach the app.
 
-For local recording, start the app or make a test instance reachable, prepare a training account and sample data, and sign in before recording. Use Playwright for browser capture when available. Install Python 3, FFmpeg, and FFprobe. FFmpeg needs H.264 and AAC encoding and the `subtitles` filter. Check the toolchain from your terminal.
+For local recording, start the app or make a test instance reachable, prepare a training account and sample data, and sign in before recording. Use Playwright for browser capture when available. Install Python 3, FFmpeg, and FFprobe. FFmpeg needs H.264 and AAC encoding and the libass `ass` filter. Check the toolchain from your terminal.
 
 ```sh
 python --version
 ffmpeg -version
 ffprobe -version
-ffmpeg -hide_banner -h filter=subtitles
+ffmpeg -hide_banner -h filter=ass
 ```
 
 Use your provider's invocation from above and give it the app URL, workflow, training data, and output location. Include a previous episode if the new video needs to match an existing series.
@@ -60,7 +60,24 @@ When updating a series, check the current app for missing steps and changed cont
 
 ## Run the media helper directly
 
-Run these commands from the skill folder. For synthesized narration, install `edge-tts` with `python -m pip install edge-tts`. This option sends the narration text to the speech service, so use training-safe text. You can also use your own voice files and caption files with the manifest format in [SKILL.md](SKILL.md).
+Run these commands from the skill folder. For synthesized narration, run `python -m pip install "edge-tts>=7.2.0" num2words`. This sends narration text to the speech service, so use training-safe text. The default rate is `-15%`.
+
+**Show each subject before you name it.** Keep the control, figure, or result readable for the entire explanation. Wait for scrolling and loading to finish. Check each phrase in the export and retime or record again if anything is hidden.
+
+Load the hover overlay before navigation alongside your cursor indicator. In Playwright JS, use the following pattern.
+
+```js
+await context.addInitScript({ path: "scripts/tutorial_highlight.js" });
+const page = await context.newPage();
+await page.goto(trainingUrl);
+const amount = page.getByText("₱1,250", { exact: true });
+await amount.hover();
+await amount.evaluate(el => window.tutorialHighlight(el));
+```
+
+Controls highlight automatically on hover. The last line explicitly highlights static information. The blue outline and tint clear when the pointer moves away. For Python Playwright, use `await context.add_init_script(path="scripts/tutorial_highlight.js")` and `await amount.evaluate("el => window.tutorialHighlight(el)")`.
+
+Write numbers as displayed. In Taglish, `₱1,250` is spoken as “one thousand two hundred fifty pesos”. The MP4 highlights that figure throughout its reading and otherwise highlights one word at a time in yellow. The SRT remains plain text. Keep each generated `.words.json` with its narration. See [SKILL.md](SKILL.md) for supplied audio. Older manifests without word timings render static captions with a warning. Regenerate narration or supply timings before publishing. Existing samples predate these changes.
 
 1. Save the narration as `narration.json`. Each scene needs a unique `id`.
 

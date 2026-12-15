@@ -9,6 +9,9 @@ import re
 import subprocess
 import tempfile
 import textwrap
+import sys
+
+from tutorial_words import ASS_HEADER, align, blocks, dialogue, highlight, layout, prepare, replace_phrases
 
 LEAD = 0.10
 PREROLL = 0.45
@@ -111,22 +114,29 @@ async def narrate(args):
             raise ValueError(f"Scene {identity} has no narration.")
         audio = args.work_dir / f"{identity}.mp3"
         captions = args.work_dir / f"{identity}.srt"
-        subtitles = edge_tts.SubMaker()
+        display, spoken = prepare(text)
+        events = []
+        timings = args.work_dir / f"{identity}.words.json"
         partial = audio.with_suffix(".partial.mp3")
         try:
             with partial.open("wb") as stream:
-                async for event in edge_tts.Communicate(text, args.voice, rate=args.rate).stream():
+                voice = edge_tts.Communicate(" ".join(spoken), args.voice, rate=args.rate,
+                                             boundary="WordBoundary")
+                async for event in voice.stream():
                     if event["type"] == "audio":
                         stream.write(event["data"])
-                    else:
-                        subtitles.feed(event)
-            captions.write_text(subtitles.get_srt(), encoding="utf-8")
+                    elif event["type"] == "WordBoundary":
+                        events.append(event)
+            words = align(display, spoken, events)
+            write_json(timings, words)
+            write_cues(captions, [Cue(b[0]["start"], b[-1]["end"], layout(b)) for b in blocks(words)])
             read_cues(captions)
             partial.replace(audio)
         finally:
             partial.unlink(missing_ok=True)
         seconds = duration(probe(audio))
-        manifest.append(dict(id=identity, audio=audio.name, captions=captions.name, duration=seconds))
+        manifest.append(dict(id=identity, audio=audio.name, captions=captions.name,
+                             words=timings.name, duration=seconds))
         print(f"{identity}: {seconds:.2f}s", flush=True)
     write_json(args.work_dir / "manifest.json", manifest)
 
@@ -218,7 +228,7 @@ def render(args):
     trim_start = max(0, starts[0] - PREROLL)
     with tempfile.TemporaryDirectory(prefix="tutorial-render-", dir=destination.parent) as temporary:
         work = Path(temporary)
-        clips, cues = [], []
+        clips, cues, events = [], [], []
         silence = starts[0] - trim_start
         if silence > 0.001:
             ffmpeg("-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{silence:.3f}", work / "lead.wav")
@@ -234,20 +244,39 @@ def render(args):
             ffmpeg("-i", audio, "-af", "adelay=100,apad", "-t", f"{window:.3f}",
                    "-ar", "48000", "-ac", "1", work / local)
             clips.append(local)
-            cues.extend(timed_cues(read_cues(args.manifest.parent / scene["captions"]),
-                                   start - trim_start + LEAD, length, replacements))
+            offset = start - trim_start + LEAD
+            if scene.get("words"):
+                words = read_json(args.manifest.parent / scene["words"])
+                if not words:
+                    raise ValueError(f"Missing word timings for {scene['id']}.")
+                previous = 0
+                for word in words:
+                    word["start"] = max(previous, finite_seconds(word["start"]))
+                    previous = word["end"] = min(length, finite_seconds(word["end"]))
+                    if previous <= word["start"] or not word["text"].strip():
+                        raise ValueError(f"Invalid word timing for {scene['id']}.")
+                for block in blocks(replace_phrases(words, replacements)):
+                    cues.append(Cue(offset + block[0]["start"], offset + block[-1]["end"], layout(block)))
+                    events.extend(highlight(block, offset))
+            else:
+                print(f"Warning: {scene['id']} has no word timestamps. Static captions only.", file=sys.stderr)
+                for cue in timed_cues(read_cues(args.manifest.parent / scene["captions"]),
+                                      offset, length, replacements):
+                    cues.append(cue)
+                    events.append(dialogue(cue.start, cue.end, layout([{"text": cue.text}], False)))
         if cues[-1].end > recorded_end - trim_start + 0.05:
             raise ValueError("The recording ends before the final narration caption.")
         (work / "audio.txt").write_text("\n".join(f"file '{clip}'" for clip in clips) + "\n", encoding="ascii")
         srt = work / "captions.srt"
         write_cues(srt, cues)
+        (work / "captions.ass").write_text(ASS_HEADER + "".join(events), encoding="utf-8")
         staged = work / "episode.mp4"
         filters = (
             f"trim=start={trim_start:.3f}:end={end:.3f},setpts=PTS-STARTPTS,fps=25,"
             "scale=1728:972:force_original_aspect_ratio=decrease:force_divisible_by=2,"
             "pad=1920:1080:(ow-iw)/2:(972-ih)/2:color=0x111827,setsar=1,"
             f"tpad=stop_mode=clone:stop_duration={TAIL_PAD},"
-            "subtitles=captions.srt:force_style='FontName=Arial,FontSize=12,Bold=1,Outline=1,Shadow=0,MarginV=5'"
+            "ass=captions.ass"
         )
         ffmpeg("-i", video, "-f", "concat", "-safe", "1", "-i", "audio.txt",
                "-map", "0:v:0", "-map", "1:a:0", "-vf", filters, "-af", "loudnorm=I=-17:TP=-1.5:LRA=7",
@@ -271,7 +300,7 @@ def main():
     voice.add_argument("narration", type=Path)
     voice.add_argument("--work-dir", type=Path, required=True)
     voice.add_argument("--voice", required=True)
-    voice.add_argument("--rate", default="-5%")
+    voice.add_argument("--rate", default="-15%", help="Narration speed (default %(default)s).")
     video = commands.add_parser("render", help="Render scene narration and captions into a staged MP4.")
     video.add_argument("capture", type=Path)
     video.add_argument("manifest", type=Path)
