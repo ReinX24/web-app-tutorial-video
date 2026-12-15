@@ -1,5 +1,9 @@
 # VOS tutorial conventions
 
+- Keep the exact VOS field, amount, status, or report row visible from before the first mention until the explanation ends. Open the correct tab and scroll first. Wait for posted values to refresh before reading them. Verify this at playback speed and redo any missed view.
+- Use the recording overlay alongside the blue cursor. Point out noninteractive balances and totals explicitly. Check the blue outline follows the whole control and leaves amounts readable.
+- Keep Taglish narration with English numbers. Preserve displayed precision, including three-decimal balances. Read codes like CP-004771 digit by digit after the prefix. Verify yellow word timing and full-amount highlighting in the MP4 and unchanged figures in the plain SRT.
+
 - Inspect the related series under `video-tutorials/`. Separate Bank Management from Bank Reconciliation. Continue the published numbering, and tie a narrow addendum to its original episode.
 - Use the current VOS UI and repository fixtures to ground the scene list. Reuse a demo record when its final state supports the new episode. Start with a separate fund, period, or record when the prior demo state would make the workflow invalid.
 - Match the series' 1080p layout, conversational Taglish narration, expanded sidebar, blue cursor highlight, and on-screen captions plus SRT. Use `fil-PH-BlessicaNeural` at `-15%` when available. Follow the guided pacing in SKILL.md even when earlier episodes move faster.
